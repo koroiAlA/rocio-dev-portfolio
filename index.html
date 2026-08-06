@@ -8,198 +8,35 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Space+Mono:wght@400;700&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
 <style>
         @import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
-        
-        :root {
-            --cubic-bezier: cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        body {
-            background-color: #131313;
-            color: #e4e2e1;
-            overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-
-        .hover-lift {
-            transition: transform 0.3s var(--cubic-bezier), border-color 0.3s var(--cubic-bezier);
-        }
-
-        .hover-lift:hover {
-            transform: translateY(-4px);
-            border-color: #c0c1ff;
-        }
-
-        .status-pulse {
-            position: relative;
-        }
-
-        .status-pulse::after {
-            content: '';
-            position: absolute;
-            width: 8px;
-            height: 8px;
-            background-color: #c0c1ff;
-            border-radius: 50%;
-            left: -16px;
-            top: 50%;
-            transform: translateY(-50%);
-            box-shadow: 0 0 0 rgba(192, 193, 255, 0.4);
-            animation: pulse 2s infinite;
-        }
-
-        @keyframes pulse {
-            0% { box-shadow: 0 0 0 0 rgba(192, 193, 255, 0.7); }
-            70% { box-shadow: 0 0 0 10px rgba(192, 193, 255, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(192, 193, 255, 0); }
-        }
-
-        .hero-gradient {
-            background: radial-gradient(circle at 50% 50%, rgba(95, 94, 94, 0.05) 0%, rgba(19, 19, 19, 0) 70%);
-        }
-
-        .line-divider {
-            width: 0;
-            height: 1px;
-            background-color: #444748;
-            animation: expand-line 1.5s var(--cubic-bezier) forwards;
-        }
-
-        @keyframes expand-line {
-            to { width: 100%; }
-        }
-
-        .reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 1.2s var(--cubic-bezier);
-        }
-
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        .text-shimmer {
-            background: linear-gradient(90deg, #e4e2e1 0%, #c0c1ff 50%, #e4e2e1 100%);
-            background-size: 200% auto;
-            color: transparent;
-            -webkit-background-clip: text;
-            background-clip: text;
-            transition: 0.5s;
-        }
-
-        .text-shimmer:hover {
-            animation: shimmer 2s linear infinite;
-        }
-
-        @keyframes shimmer {
-            to { background-position: 200% center; }
-        }
-
-        .magnetic-btn {
-            position: relative;
-            transition: transform 0.3s var(--cubic-bezier);
-            background: rgba(198, 198, 199, 0.1);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(228, 226, 225, 0.1);
-        }
-
-        .glass-card {
-            background: rgba(31, 32, 32, 0.4);
-            backdrop-filter: blur(16px);
-            border: 1px solid rgba(142, 145, 146, 0.2);
-        }
+        :root { --cubic-bezier: cubic-bezier(0.16, 1, 0.3, 1); }
+        body { background-color: #131313; color: #e4e2e1; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .hover-lift { transition: transform 0.3s var(--cubic-bezier), border-color 0.3s var(--cubic-bezier); }
+        .hover-lift:hover { transform: translateY(-4px); border-color: #c0c1ff; }
+        .status-pulse { position: relative; }
+        .status-pulse::after { content: ''; position: absolute; width: 8px; height: 8px; background-color: #c0c1ff; border-radius: 50%; left: -16px; top: 50%; transform: translateY(-50%); box-shadow: 0 0 0 rgba(192, 193, 255, 0.4); animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(192, 193, 255, 0.7); } 70% { box-shadow: 0 0 0 10px rgba(192, 193, 255, 0); } 100% { box-shadow: 0 0 0 0 rgba(192, 193, 255, 0); } }
+        .hero-gradient { background: radial-gradient(circle at 50% 50%, rgba(95, 94, 94, 0.05) 0%, rgba(19, 19, 19, 0) 70%); }
+        .line-divider { width: 0; height: 1px; background-color: #444748; animation: expand-line 1.5s var(--cubic-bezier) forwards; }
+        @keyframes expand-line { to { width: 100%; } }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 1.2s var(--cubic-bezier); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .text-shimmer { background: linear-gradient(90deg, #e4e2e1 0%, #c0c1ff 50%, #e4e2e1 100%); background-size: 200% auto; color: transparent; -webkit-background-clip: text; background-clip: text; transition: 0.5s; }
+        .text-shimmer:hover { animation: shimmer 2s linear infinite; }
+        @keyframes shimmer { to { background-position: 200% center; } }
+        .magnetic-btn { position: relative; transition: transform 0.3s var(--cubic-bezier); background: rgba(198, 198, 199, 0.1); backdrop-filter: blur(12px); border: 1px solid rgba(228, 226, 225, 0.1); }
+        .glass-card { background: rgba(31, 32, 32, 0.4); backdrop-filter: blur(16px); border: 1px solid rgba(142, 145, 146, 0.2); }
     </style>
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
-            theme: {
-                extend: {
-                    "colors": {
-                        "on-secondary-fixed": "#1a1c1c",
-                        "on-background": "#e4e2e1",
-                        "primary": "#c9c6c5",
-                        "on-secondary": "#2f3131",
-                        "surface-tint": "#c9c6c5",
-                        "tertiary-container": "#020039",
-                        "background": "#131313",
-                        "primary-container": "#0a0a0a",
-                        "inverse-primary": "#5f5e5e",
-                        "outline": "#8e9192",
-                        "on-surface": "#e4e2e1",
-                        "tertiary": "#c0c1ff",
-                        "on-surface-variant": "#c4c7c7",
-                        "surface-container": "#1f2020",
-                        "outline-variant": "#444748",
-                        "on-primary-fixed-variant": "#474646",
-                        "secondary-container": "#454747",
-                        "surface-container-low": "#1b1c1c",
-                        "on-tertiary": "#1000a9",
-                        "surface-dim": "#131313",
-                        "secondary": "#c6c6c7",
-                        "on-tertiary-fixed": "#07006c",
-                        "on-tertiary-fixed-variant": "#2f2ebe",
-                        "on-primary-container": "#7b7979",
-                        "surface-container-lowest": "#0e0e0e",
-                        "inverse-surface": "#e4e2e1",
-                        "surface-container-highest": "#353535",
-                        "on-secondary-container": "#b4b5b5",
-                        "surface-bright": "#393939",
-                        "on-primary": "#313030",
-                        "tertiary-fixed": "#e1e0ff",
-                        "surface": "#131313",
-                        "on-secondary-fixed-variant": "#454747",
-                        "on-error-container": "#ffdad6",
-                        "inverse-on-surface": "#303030",
-                        "error": "#ffb4ab",
-                        "secondary-fixed-dim": "#c6c6c7",
-                        "on-error": "#690005",
-                        "error-container": "#93000a",
-                        "surface-variant": "#353535",
-                        "surface-container-high": "#2a2a2a",
-                        "primary-fixed-dim": "#c9c6c5",
-                        "primary-fixed": "#e5e2e1",
-                        "on-tertiary-container": "#6568f3",
-                        "tertiary-fixed-dim": "#c0c1ff",
-                        "secondary-fixed": "#e2e2e2",
-                        "on-primary-fixed": "#1c1b1b"
-                    },
-                    "borderRadius": {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                    "spacing": {
-                        "margin-desktop": "80px",
-                        "margin-mobile": "24px",
-                        "container-max": "1440px",
-                        "unit": "8px",
-                        "gutter": "32px",
-                        "section-gap": "160px"
-                    },
-                    "fontFamily": {
-                        "code-label": ["Space Mono"],
-                        "headline-md": ["Playfair Display"],
-                        "display-lg-mobile": ["Playfair Display"],
-                        "body-sm": ["Geist"],
-                        "body-lg": ["Geist"],
-                        "display-lg": ["Playfair Display"]
-                    },
-                    "fontSize": {
-                        "code-label": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "400"}],
-                        "headline-md": ["40px", {"lineHeight": "1.3", "fontWeight": "600"}],
-                        "display-lg-mobile": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
-                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
-                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
-                        "display-lg": ["80px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
-                    }
-                },
-            },
+            theme: { extend: {
+                "colors": { "on-secondary-fixed": "#1a1c1c", "on-background": "#e4e2e1", "primary": "#c9c6c5", "on-secondary": "#2f3131", "surface-tint": "#c9c6c5", "tertiary-container": "#020039", "background": "#131313", "primary-container": "#0a0a0a", "inverse-primary": "#5f5e5e", "outline": "#8e9192", "on-surface": "#e4e2e1", "tertiary": "#c0c1ff", "on-surface-variant": "#c4c7c7", "surface-container": "#1f2020", "outline-variant": "#444748", "on-primary-fixed-variant": "#474646", "secondary-container": "#454747", "surface-container-low": "#1b1c1c", "on-tertiary": "#1000a9", "surface-dim": "#131313", "secondary": "#c6c6c7", "on-tertiary-fixed": "#07006c", "on-tertiary-fixed-variant": "#2f2ebe", "on-primary-container": "#7b7979", "surface-container-lowest": "#0e0e0e", "inverse-surface": "#e4e2e1", "surface-container-highest": "#353535", "on-secondary-container": "#b4b5b5", "surface-bright": "#393939", "on-primary": "#313030", "tertiary-fixed": "#e1e0ff", "surface": "#131313", "on-secondary-fixed-variant": "#454747", "on-error-container": "#ffdad6", "inverse-on-surface": "#303030", "error": "#ffb4ab", "secondary-fixed-dim": "#c6c6c7", "on-error": "#690005", "error-container": "#93000a", "surface-variant": "#353535", "surface-container-high": "#2a2a2a", "primary-fixed-dim": "#c9c6c5", "primary-fixed": "#e5e2e1", "on-tertiary-container": "#6568f3", "tertiary-fixed-dim": "#c0c1ff", "secondary-fixed": "#e2e2e2", "on-primary-fixed": "#1c1b1b" },
+                "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                "spacing": { "margin-desktop": "80px", "margin-mobile": "24px", "container-max": "1440px", "unit": "8px", "gutter": "32px", "section-gap": "160px" },
+                "fontFamily": { "code-label": ["Space Mono"], "headline-md": ["Playfair Display"], "display-lg-mobile": ["Playfair Display"], "body-sm": ["Geist"], "body-lg": ["Geist"], "display-lg": ["Playfair Display"] },
+                "fontSize": { "code-label": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "400"}], "headline-md": ["40px", {"lineHeight": "1.3", "fontWeight": "600"}], "display-lg-mobile": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}], "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}], "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}], "display-lg": ["80px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}] }
+            } },
         }
     </script>
 </head>
@@ -208,25 +45,18 @@
 <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-6 max-w-container-max mx-auto">
 <div class="flex items-center gap-8">
 <span class="font-headline-md text-headline-md font-bold text-on-background tracking-tighter cursor-default">ROCIO.DEV</span>
-<div class="hidden lg:flex items-center gap-2 font-code-label text-code-label text-on-surface-variant status-pulse ml-4">
-                    DISPONIBLE PARA NUEVAS OPORTUNIDADES
-                </div>
+<div class="hidden lg:flex items-center gap-2 font-code-label text-code-label text-on-surface-variant status-pulse ml-4">DISPONIBLE PARA NUEVAS OPORTUNIDADES</div>
 </div>
 <div class="hidden md:flex items-center gap-gutter font-code-label text-code-label">
 <a class="text-primary border-b-2 border-primary pb-1 transition-all duration-300" href="#proyectos">Proyectos</a>
 <a class="text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="#especialidad">Especialidad</a>
 <a class="text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="#contacto">Contacto</a>
-<div class="ml-4 flex items-center text-on-surface-variant">
-<span class="material-symbols-outlined hover:text-tertiary transition-all duration-300 ease-out cursor-pointer">sensors</span>
+<div class="ml-4 flex items-center text-on-surface-variant"><span class="material-symbols-outlined hover:text-tertiary transition-all duration-300 ease-out cursor-pointer">sensors</span></div>
 </div>
-</div>
-<div class="md:hidden">
-<span class="material-symbols-outlined text-on-surface">menu</span>
-</div>
+<div class="md:hidden"><span class="material-symbols-outlined text-on-surface">menu</span></div>
 </div>
 </nav>
 <main class="relative min-h-screen">
-<!-- Hero Section -->
 <section class="relative pt-40 pb-20 md:pt-60 md:pb-section-gap overflow-hidden">
 <div class="absolute inset-0 w-full h-full opacity-50" style="display:block;">
 <canvas id="shader-canvas-ANIMATION_6" style="display:block;width:100%;height:100%"></canvas>
@@ -236,30 +66,20 @@
   function syncSize() {
     const w = canvas.clientWidth  || 1280;
     const h = canvas.clientHeight || 720;
-    if (canvas.width !== w || canvas.height !== h) {
-      canvas.width  = w;
-      canvas.height = h;
-    }
+    if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
   }
-  if (typeof ResizeObserver !== 'undefined') {
-    new ResizeObserver(syncSize).observe(canvas);
-  }
+  if (typeof ResizeObserver !== 'undefined') { new ResizeObserver(syncSize).observe(canvas); }
   syncSize();
-
   const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
   if (!gl) return;
   const vs = `attribute vec2 a_position;
 varying vec2 v_texCoord;
-void main() {
-  v_texCoord = a_position * 0.5 + 0.5;
-  gl_Position = vec4(a_position, 0.0, 1.0);
-}`;
+void main() { v_texCoord = a_position * 0.5 + 0.5; gl_Position = vec4(a_position, 0.0, 1.0); }`;
   const fs = `precision highp float;
 varying vec2 v_texCoord;
 uniform float u_time;
 uniform vec2 u_resolution;
 uniform vec2 u_mouse;
-
 void main() {
     vec2 uv = v_texCoord;
     vec2 p = (gl_FragCoord.xy * 2.0 - u_resolution.xy) / min(u_resolution.x, u_resolution.y);
@@ -279,12 +99,7 @@ void main() {
     color += vec3(1.0, 1.0, 1.0) * glow;
     gl_FragColor = vec4(color, 1.0);
 }`;
-  function cs(type, src) {
-    const s = gl.createShader(type);
-    gl.shaderSource(s, src);
-    gl.compileShader(s);
-    return s;
-  }
+  function cs(type, src) { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; }
   const prog = gl.createProgram();
   gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
   gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
@@ -310,10 +125,7 @@ void main() {
     }
   });
   let isPaused = false;
-  document.addEventListener('visibilitychange', () => {
-    isPaused = document.hidden;
-  });
-
+  document.addEventListener('visibilitychange', () => { isPaused = document.hidden; });
   function render(t) {
     if (typeof ResizeObserver === 'undefined') syncSize();
     if (!isPaused) {
@@ -337,56 +149,29 @@ void main() {
   const container = document.getElementById('threejs-container-ANIMATION_7');
   const width = container.clientWidth || window.innerWidth;
   const height = container.clientHeight || window.innerHeight;
-
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(75, width / height, 0.1, 1000);
   const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
-
   renderer.setSize(width, height);
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
   container.appendChild(renderer.domElement);
-
   const group = new THREE.Group();
-  const material = new THREE.MeshPhongMaterial({
-      color: 0xffffff,
-      wireframe: true,
-      transparent: true,
-      opacity: 0.15
-  });
-
+  const material = new THREE.MeshPhongMaterial({ color: 0xffffff, wireframe: true, transparent: true, opacity: 0.15 });
   const geometry = new THREE.IcosahedronGeometry(1.5, 2);
   const mesh = new THREE.Mesh(geometry, material);
   group.add(mesh);
-
-  const innerMaterial = new THREE.MeshPhongMaterial({
-      color: 0xffffff,
-      transparent: true,
-      opacity: 0.05,
-      flatShading: true
-  });
+  const innerMaterial = new THREE.MeshPhongMaterial({ color: 0xffffff, transparent: true, opacity: 0.05, flatShading: true });
   const innerGeometry = new THREE.IcosahedronGeometry(1.2, 1);
   const innerMesh = new THREE.Mesh(innerGeometry, innerMaterial);
   group.add(innerMesh);
-
   scene.add(group);
-
   const light = new THREE.DirectionalLight(0xffffff, 1);
   light.position.set(5, 5, 5);
   scene.add(light);
   scene.add(new THREE.AmbientLight(0xffffff, 0.5));
-
   camera.position.z = 4;
-
-  let mouseX = 0;
-  let mouseY = 0;
-  let targetX = 0;
-  let targetY = 0;
-
-  window.addEventListener('mousemove', (e) => {
-      mouseX = (e.clientX - window.innerWidth / 2) / 100;
-      mouseY = (e.clientY - window.innerHeight / 2) / 100;
-  });
-
+  let mouseX = 0, mouseY = 0, targetX = 0, targetY = 0;
+  window.addEventListener('mousemove', (e) => { mouseX = (e.clientX - window.innerWidth / 2) / 100; mouseY = (e.clientY - window.innerHeight / 2) / 100; });
   window.addEventListener('resize', () => {
       const w = container.clientWidth || window.innerWidth;
       const h = container.clientHeight || window.innerHeight;
@@ -394,7 +179,6 @@ void main() {
       camera.updateProjectionMatrix();
       renderer.setSize(w, h);
   });
-
   function animate() {
       requestAnimationFrame(animate);
       if (document.hidden) return;
@@ -414,34 +198,20 @@ void main() {
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-4 md:grid-cols-12 gap-gutter relative z-10 reveal">
 <div class="col-span-4 md:col-span-4 flex flex-col justify-start">
 <span class="font-code-label text-code-label text-tertiary mb-6 block uppercase tracking-[0.2em]">Lima, Perú / Remoto</span>
-<h2 class="font-headline-md text-headline-md text-on-surface-variant opacity-60 leading-tight">
-                Interfaces sólidas, construidas con criterio.
-            </h2>
+<h2 class="font-headline-md text-headline-md text-on-surface-variant opacity-60 leading-tight">Interfaces sólidas, construidas con criterio.</h2>
 </div>
 <div class="col-span-4 md:col-span-8 flex flex-col items-start md:pl-gutter">
 <div class="w-full mb-8">
 <div class="line-divider mb-12"></div>
-<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-background leading-none mb-4">
-<span class="text-shimmer cursor-default">ROCIO ALBERTO</span>
-</h1>
-<p class="font-headline-md text-headline-md text-primary mb-12 italic opacity-80">
-                    Frontend Developer (React) &middot; Fullstack en crecimiento
-                </p>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-background leading-none mb-4"><span class="text-shimmer cursor-default">ROCIO ALBERTO</span></h1>
+<p class="font-headline-md text-headline-md text-primary mb-12 italic opacity-80">Frontend Developer (React) &middot; Fullstack en crecimiento</p>
 </div>
 <div class="w-full max-w-2xl">
-<h3 class="font-display-lg-mobile md:text-[64px] md:leading-[1.1] text-on-background font-bold tracking-tighter mb-10">
-                    INTERFACES CON <br/>PROPÓSITO
-                </h3>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 leading-relaxed">
-                    Desarrolladora Frontend con cerca de 7 años de experiencia construyendo interfaces web con React y JavaScript moderno. Actualmente ampliando mi perfil hacia Fullstack, construyendo proyectos propios con Node.js, Express y bases de datos relacionales y no relacionales.
-                </p>
+<h3 class="font-display-lg-mobile md:text-[64px] md:leading-[1.1] text-on-background font-bold tracking-tighter mb-10">INTERFACES CON <br/>PROPÓSITO</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 leading-relaxed">Desarrolladora Frontend con cerca de 7 años de experiencia construyendo interfaces web con React y JavaScript moderno. Actualmente ampliando mi perfil hacia Fullstack, construyendo proyectos propios con Node.js, Express y bases de datos relacionales y no relacionales.</p>
 <div class="flex flex-wrap gap-4">
-<a href="https://drive.google.com/file/d/1vkcJP8-1iNW-cgfh0O5-q868j1sINclq/view?usp=sharing" target="_blank" download class="magnetic-btn inline-block bg-secondary text-on-primary px-10 py-5 font-code-label text-code-label font-bold uppercase tracking-widest hover:bg-tertiary transition-all duration-300 ease-out border border-transparent">
-                        Descargar CV
-                    </a>
-<a href="#contacto" class="magnetic-btn inline-block bg-transparent border border-outline-variant text-on-background px-10 py-5 font-code-label text-code-label font-bold uppercase tracking-widest hover:border-tertiary transition-all duration-300 ease-out">
-                        Contactar
-                    </a>
+<a href="https://drive.google.com/file/d/1vkcJP8-1iNW-cgfh0O5-q868j1sINclq/view?usp=sharing" target="_blank" download class="magnetic-btn inline-block bg-secondary text-on-primary px-10 py-5 font-code-label text-code-label font-bold uppercase tracking-widest hover:bg-tertiary transition-all duration-300 ease-out border border-transparent">Descargar CV</a>
+<a href="#contacto" class="magnetic-btn inline-block bg-transparent border border-outline-variant text-on-background px-10 py-5 font-code-label text-code-label font-bold uppercase tracking-widest hover:border-tertiary transition-all duration-300 ease-out">Contactar</a>
 </div>
 </div>
 </div>
@@ -451,22 +221,17 @@ void main() {
 <div class="w-px h-16 bg-gradient-to-b from-primary to-transparent"></div>
 </div>
 </section>
-
-<!-- Proyectos -->
 <section id="proyectos" class="bg-surface-container-lowest py-section-gap">
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop reveal">
 <div class="grid grid-cols-4 md:grid-cols-12 gap-gutter">
 <div class="col-span-4 md:col-span-8 group">
 <div class="relative overflow-hidden aspect-[16/9] bg-surface-container border border-outline-variant hover-lift cursor-pointer">
 <img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Uber Fleet Dashboard - demo" src="/img/uber-fleet-dashboard.gif"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/60 to-black/10 group-hover:from-black/95 group-hover:via-black/70 group-hover:to-black/20 opacity-90 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-10">
+<div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/60 to-black/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-10">
 <span class="font-code-label text-tertiary mb-2" style="text-shadow: 0 2px 8px rgba(0,0,0,0.8);">01 / Uber Fleet Dashboard</span>
 <h3 class="font-headline-md text-on-background" style="text-shadow: 0 2px 8px rgba(0,0,0,0.8);">Sistema de gestión de flotas en tiempo real</h3>
 <p class="font-body-sm text-on-surface-variant mt-2 max-w-md" style="text-shadow: 0 2px 6px rgba(0,0,0,0.9);">API REST con Node.js, Express, TypeScript y PostgreSQL (Prisma), consumida por un frontend en React con mapas interactivos (Leaflet) para ~200 taxis en Beijing.</p>
-<a href="https://github.com/koroiAlA/uber-fleet-dashboard" target="_blank" class="mt-4 inline-flex items-center gap-2 font-code-label text-[11px] uppercase tracking-widest text-on-background border border-outline-variant px-5 py-3 w-fit hover:border-tertiary hover:text-tertiary transition-all duration-300">
-    Ver en GitHub
-    <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
-</a>
+<a href="https://github.com/koroiAlA/uber-fleet-dashboard" target="_blank" class="mt-4 inline-flex items-center gap-2 font-code-label text-[11px] uppercase tracking-widest text-on-background border border-outline-variant px-5 py-3 w-fit hover:border-tertiary hover:text-tertiary transition-all duration-300">Ver en GitHub<span class="material-symbols-outlined text-[16px]">arrow_outward</span></a>
 </div>
 </div>
 </div>
@@ -481,27 +246,20 @@ void main() {
 <span class="font-code-label text-[10px] border border-outline-variant px-3 py-1 rounded-full">DOCKER</span>
 <span class="font-code-label text-[10px] border border-outline-variant px-3 py-1 rounded-full">REACT</span>
 </div>
-<a href="https://github.com/koroiAIA/TU-REPO-COMANDAOS" target="_blank" class="mt-6 inline-flex items-center gap-2 font-code-label text-[11px] uppercase tracking-widest text-on-background border border-outline-variant px-5 py-3 w-fit hover:border-tertiary hover:text-tertiary transition-all duration-300">
-    Ver en GitHub
-    <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
-</a>
+<a href="https://github.com/koroiAlA/comandaos-frontend" target="_blank" class="mt-6 inline-flex items-center gap-2 font-code-label text-[11px] uppercase tracking-widest text-on-background border border-outline-variant px-5 py-3 w-fit hover:border-tertiary hover:text-tertiary transition-all duration-300">Ver en GitHub<span class="material-symbols-outlined text-[16px]">arrow_outward</span></a>
 </div>
 <div class="mt-auto relative overflow-hidden flex-1">
-<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="ComandaOS - demo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3HGNgYMqFfnnyvhfJOnjwEkSaOOh2VVlVbYuIZ4kE-vVP8N9OuD0WJxi3U9wqACFLZ-XNmbwgPyj6tCNo-o2ZH5WAVBraP0VU_8zGFezmMYRHgcm1agQuNj3uMiMsbzxVcnXa8s6y-PMlsCK_pMQ-tvuViusD7e2S6zM6IAi2FStQLIYtrIpSA6qNogy4Zk2-b_NSbhV6nts4SotuvMYyQz-zIFRaLzZNWVw-koP_stbcTIjcgntouqcL3fXq4rXyZYN_LGEvYUWi"/>
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="ComandaOS - demo" src="/img/comandaos.gif"/>
 </div>
 </div>
 </div>
 </div>
 </div>
 </section>
-
-<!-- Technical Expertise Row -->
 <section id="especialidad" class="py-section-gap border-t border-outline-variant bg-background overflow-hidden">
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop reveal">
 <div class="grid grid-cols-4 md:grid-cols-12 gap-gutter items-center">
-<div class="col-span-4 md:col-span-3">
-<h2 class="font-code-label text-code-label text-on-surface-variant uppercase tracking-[0.3em]">Stack<br/>Técnico</h2>
-</div>
+<div class="col-span-4 md:col-span-3"><h2 class="font-code-label text-code-label text-on-surface-variant uppercase tracking-[0.3em]">Stack<br/>Técnico</h2></div>
 <div class="col-span-4 md:col-span-9">
 <div class="flex flex-wrap gap-y-8 gap-x-12 opacity-40">
 <span class="font-display-lg-mobile text-[32px] md:text-[40px] text-on-background font-bold tracking-tighter hover:opacity-100 hover:text-tertiary transition-all duration-300 cursor-default">REACT</span>
@@ -520,9 +278,7 @@ void main() {
 <div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto gap-gutter reveal">
 <div class="flex flex-col gap-4">
 <span class="font-headline-md text-headline-md text-on-background font-bold tracking-tighter">ROCIO ALBERTO</span>
-<p class="font-code-label text-code-label text-on-surface-variant max-w-xs leading-relaxed uppercase">
-                    © 2026 · Frontend Developer · Lima, Perú
-                </p>
+<p class="font-code-label text-code-label text-on-surface-variant max-w-xs leading-relaxed uppercase">© 2026 · Frontend Developer · Lima, Perú</p>
 </div>
 <div class="flex gap-gutter font-code-label text-code-label text-on-surface-variant">
 <a class="hover:text-tertiary underline transition-all duration-300" href="https://github.com/koroiAlA">GitHub</a>
@@ -533,15 +289,9 @@ void main() {
 </footer>
 <script>
     const revealObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('active');
-            }
-        });
+        entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('active'); } });
     }, { threshold: 0.1 });
-
     document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-
     document.querySelectorAll('.magnetic-btn').forEach(btn => {
         btn.addEventListener('mousemove', (e) => {
             const rect = btn.getBoundingClientRect();
@@ -549,17 +299,11 @@ void main() {
             const y = e.clientY - rect.top - rect.height / 2;
             btn.style.transform = `translate(${x * 0.3}px, ${y * 0.3}px)`;
         });
-        btn.addEventListener('mouseleave', () => {
-            btn.style.transform = 'translate(0, 0)';
-        });
+        btn.addEventListener('mouseleave', () => { btn.style.transform = 'translate(0, 0)'; });
     });
-
     setInterval(() => {
         const status = document.querySelector('.status-pulse');
-        if (status) {
-            status.style.opacity = '0.8';
-            setTimeout(() => { status.style.opacity = '1'; }, 100);
-        }
+        if (status) { status.style.opacity = '0.8'; setTimeout(() => { status.style.opacity = '1'; }, 100); }
     }, 3000);
 </script>
 </body></html>
